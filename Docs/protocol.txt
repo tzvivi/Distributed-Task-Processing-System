@@ -1,0 +1,21 @@
+// Task (JSON format)
+{
+  "task_id": "{guid}",
+  "type": "cpu_bound", // e.g. cpu_bound / io_bound / mixed
+  "payload": { "n": 5000 },
+  "priority": 1,
+  "submitted_at": "2025-09-25T12:00:00Z",
+  "max_retries": 3
+}
+
+// Result (JSON format)
+{
+  "task_id": "{guid}",
+  "status": "success", // success / failed / in_progress / pending
+  "result": 12345,
+  "error": null,
+  "duration_ms": 230,
+  "completed_at": "2025-09-25T12:00:03Z"
+}
+
+Transport notes: - Use TCP sockets. Each message prefixed with 4-byte length header (big-endian) to handle framing over stream. - All payloads encoded UTF-8.
