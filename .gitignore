@@ -1,0 +1,18 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/Docs/Diagram.drawio.png
+/Docs/drawio_diagram.xml
+
+# Ignore build output
+bin/
+obj/
+
+# Ignore logs
+logs/
+
+# Ignore user-specific Visual Studio files
+*.user
+*.suo
+*.vs/
